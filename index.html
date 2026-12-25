@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>StudyMate</h2>
+
+            <nav>
+                <a href="index.html" class="active">Dashboard</a>
+                <a href="subjects.html">My Subjects</a>
+                <a href="tasks.html">My Tasks</a>
+                <a href="planner.html">Study Planner</a>
+                <a href="progress.html">My Progress</a>
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <header>
+                <h1>Welcome Back, Student!</h1>
+                <p>Let's make today productive.</p>
+                <p id="currentDate"></p>
+            </header>
+
+            <!-- Summary Cards -->
+
+            <section class="summary-cards">
+
+                <div class="summary-card">
+                    <h3>Total Tasks</h3>
+                    <p id="totalTasks">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Completed Tasks</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Pending Tasks</h3>
+                    <p id="pendingTasks">0</p>
+                </div>
+
+            </section>
+
+            <!-- My Subjects -->
+
+            <section class="subjects">
+
+                <h2>My Subjects</h2>
+
+                <div class="subject-container" id="dashboardSubjects">
+
+                </div>
+
+            </section>
+
+            <!-- Today's Tasks -->
+
+            <section class="tasks">
+
+                <h2>Today's Tasks</h2>
+
+                <div class="task-input">
+
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Enter your study task"
+                    >
+
+                    <select id="taskSubject">
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <input
+                        type="date"
+                        id="taskDate"
+                    >
+
+                    <button onclick="addTask()">Add Task</button>
+
+                </div>
+
+                <div id="taskList"></div>
+
+                <p id="progress">Completed: 0 / 0</p>
+
+                <div class="progress-container">
+                    <div id="progressBar"></div>
+                </div>
+
+                <p id="percentage">0% Completed</p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript Files -->
+
+    <script src="script.js"></script>
+    <script src="subjects.js"></script>
+
+</body>
+
+</html>

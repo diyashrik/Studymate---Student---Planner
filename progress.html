@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Progress - StudyMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>StudyMate</h2>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="subjects.html">My Subjects</a>
+                <a href="tasks.html">My Tasks</a>
+                <a href="planner.html">Study Planner</a>
+                <a href="progress.html" class="active">My Progress</a>
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <header>
+                <h1>My Progress</h1>
+                <p>Track your study performance.</p>
+                <p id="currentDate"></p>
+            </header>
+
+            <!-- Summary Cards -->
+
+            <section class="summary-cards">
+
+                <div class="summary-card">
+                    <h3>Total Tasks</h3>
+                    <p id="totalTasks">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Completed Tasks</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+
+                <div class="summary-card">
+                    <h3>Pending Tasks</h3>
+                    <p id="pendingTasks">0</p>
+                </div>
+
+            </section>
+
+            <!-- Overall Progress -->
+
+            <section class="tasks">
+
+                <h2>Overall Study Progress</h2>
+
+                <div class="progress-container">
+                    <div id="progressBar"></div>
+                </div>
+
+                <h3 id="percentage">0% Completed</h3>
+
+                <p id="progress">Completed: 0 / 0</p>
+
+            </section>
+
+            <!-- Subject Wise Progress -->
+
+            <section class="subjects">
+
+                <h2>Subject-wise Progress</h2>
+
+                <div id="subjectProgressList">
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+    <script src="progress.js"></script>
+
+</body>
+
+</html>

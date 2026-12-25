@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Knowledge Mapper - StudyMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+            <h2>StudyMate</h2>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="subjects.html">My Subjects</a>
+                <a href="tasks.html">My Tasks</a>
+                <a href="progress.html">My Progress</a>
+                <a href="topics.html" class="active">Knowledge Mapper</a>
+                <a href="weekly.html">Weekly Planner</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+
+            <header>
+                <h1>Knowledge Dependency Mapper</h1>
+                <p>Organize your topics and their learning order.</p>
+            </header>
+
+            <section class="tasks">
+
+                <h2>Add New Topic</h2>
+
+                <div class="task-input">
+
+                    <select id="topicSubject">
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <input
+                        type="text"
+                        id="topicName"
+                        placeholder="Enter topic name"
+                    >
+
+                    <input
+                        type="text"
+                        id="prerequisite"
+                        placeholder="Prerequisite topic (optional)"
+                    >
+
+                    <button onclick="addTopic()">Add Topic</button>
+
+                </div>
+
+            </section>
+
+            <section class="subjects">
+
+                <h2>My Learning Path</h2>
+
+                <div id="topicList"></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="subjects.js"></script>
+    <script src="topics.js"></script>
+
+</body>
+</html>

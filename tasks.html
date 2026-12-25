@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Tasks - StudyMate</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <h2>StudyMate</h2>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="subjects.html">My Subjects</a>
+                <a href="tasks.html" class="active">My Tasks</a>
+                <a href="planner.html">Study Planner</a>
+                <a href="progress.html">My Progress</a>
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+
+        <main class="main-content">
+
+            <!-- Welcome Section -->
+
+            <header>
+                <h1>My Tasks</h1>
+                <p>Organize your study activities subject-wise.</p>
+                <p id="currentDate"></p>
+            </header>
+
+            <!-- Add Task Section -->
+
+            <section class="tasks">
+
+                <h2>Add New Task</h2>
+
+                <div class="task-input">
+
+                    <!-- Task Name -->
+
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Enter your study task"
+                    >
+
+                    <!-- Select Subject -->
+
+                    <select id="taskSubject">
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <!-- Due Date -->
+
+                    <input
+                        type="date"
+                        id="taskDate"
+                    >
+
+                    <!-- Add Task Button -->
+
+                    <button onclick="addTask()">Add Task</button>
+
+                </div>
+
+                <!-- Display Tasks -->
+
+                <h2>My Study Tasks</h2>
+
+                <div id="taskList"></div>
+
+                <!-- Task Progress -->
+
+                <p id="progress">Completed: 0 / 0</p>
+
+                <div class="progress-container">
+                    <div id="progressBar"></div>
+                </div>
+
+                <p id="percentage">0% Completed</p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

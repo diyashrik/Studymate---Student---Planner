@@ -1,0 +1,574 @@
+
+/* Basic Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+}
+
+
+/* Dashboard Layout */
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* Sidebar Design */
+
+.sidebar {
+    width: 280px;
+    background-color: #1e293b;
+    color: white;
+    padding: 30px 20px;
+}
+
+.sidebar h2 {
+    margin-bottom: 40px;
+    color: #60a5fa;
+}
+
+.sidebar nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.sidebar nav a:hover {
+    background-color: #334155;
+}
+
+
+/* Main Content */
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+
+
+/* Welcome Section */
+
+header {
+    margin-bottom: 35px;
+}
+
+header h1 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #64748b;
+    text-align: left;
+}
+
+
+/* Subject Section */
+
+.subjects {
+    margin-bottom: 35px;
+}
+
+.subjects h2,
+.tasks h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.subject-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.subject-card {
+    background-color: white;
+    padding: 25px;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.subject-card h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.subject-card p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+
+/* Tasks Section */
+
+.task-card {
+    background-color: white;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.task-card p {
+    text-align: left;
+    color: #334155;
+}
+
+/* Task Input Design */
+
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.task-input input {
+    padding: 12px;
+    width: 300px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.task-input button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.task-input button:hover {
+    background-color: #1d4ed8;
+}
+
+.task-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.task-card span {
+    flex: 1;
+    color: #334155;
+}
+
+.task-card input {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.task-card button {
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.task-card button:hover {
+    background-color: #dc2626;
+}
+
+#progress {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #2563eb;
+    text-align: left;
+}
+/* Progress Bar */
+
+.progress-container {
+    width: 100%;
+    height: 12px;
+    background-color: #e2e8f0;
+    border-radius: 10px;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background-color: #2563eb;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+#percentage {
+    margin-top: 8px;
+    color: #2563eb;
+    font-weight: bold;
+}
+/* Dashboard Summary Cards */
+
+.summary-cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    flex: 1;
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    border-left: 5px solid #2563eb;
+}
+
+.summary-card h3 {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.summary-card p {
+    color: #1e293b;
+    font-size: 30px;
+    font-weight: bold;
+}
+/* Responsive Dashboard */
+
+@media screen and (max-width: 768px) {
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .main-content {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .summary-cards {
+        flex-direction: column;
+    }
+
+    .subject-container {
+        flex-direction: column;
+    }
+
+    .task-input {
+        flex-wrap: wrap;
+    }
+
+    .task-input input,
+    .task-input button {
+        width: 100%;
+    }
+}
+/* Responsive Dashboard */
+
+@media screen and (max-width: 768px) {
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+    }
+
+    .sidebar nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .main-content {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .summary-cards {
+        flex-direction: column;
+    }
+
+    .subject-container {
+        flex-direction: column;
+    }
+
+    .task-input {
+        flex-wrap: wrap;
+    }
+
+    .task-input input,
+    .task-input button {
+        width: 100%;
+    }
+}
+
+/* Subject Management Buttons */
+
+.subject-card button {
+    padding: 9px 16px;
+    margin: 10px 5px 0 0;
+    border: none;
+    border-radius: 6px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.subject-card button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Subject Dropdown */
+
+.task-input select {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: white;
+    cursor: pointer;
+}
+
+
+/* Task Subject Details */
+
+.task-card small {
+    display: block;
+    margin-top: 6px;
+    color: #64748b;
+}
+
+/* Subject-wise Progress Cards */
+
+.subject-progress-card {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.subject-progress-card h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.subject-progress-card p {
+    color: #64748b;
+    margin-top: 10px;
+}
+
+.subject-progress-bar {
+    height: 100%;
+    background-color: #16a34a;
+    border-radius: 10px;
+    transition: width 0.4s ease;
+}
+
+/* ============================= */
+/* STUDY PLANNER PAGE DESIGN */
+/* ============================= */
+
+.main-content {
+    padding: 30px;
+}
+
+/* Header spacing */
+.main-content header {
+    margin-bottom: 30px;
+}
+
+.main-content header h1 {
+    margin-bottom: 10px;
+}
+
+.main-content header p {
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Individual feature cards */
+.main-content section.tasks {
+    background: #ffffff;
+    padding: 25px;
+    margin-bottom: 28px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+/* Section headings */
+.main-content section.tasks h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+/* Section descriptions */
+.main-content section.tasks p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+    color: #666;
+}
+
+/* Input arrangement */
+.main-content .task-input {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+/* Inputs and dropdowns */
+.main-content .task-input input,
+.main-content .task-input select {
+    flex: 1 1 180px;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #d5d5d5;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+/* Buttons */
+.main-content .task-input button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+/* Display areas */
+#topicList,
+#weeklySchedule,
+#capacityList,
+#missedTasks,
+#examList {
+    margin-top: 20px;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+
+    .main-content {
+        padding: 18px;
+    }
+
+    .main-content section.tasks {
+        padding: 18px;
+        margin-bottom: 20px;
+    }
+
+    .main-content section.tasks h2 {
+        font-size: 19px;
+    }
+
+    .main-content .task-input {
+        flex-direction: column;
+    }
+
+    .main-content .task-input input,
+    .main-content .task-input select,
+    .main-content .task-input button {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+/* Hover effect for Study Planner cards */
+
+.main-content section.tasks {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.main-content section.tasks:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+/* Planned vs Actual Analytics */
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.analytics-card {
+    background: #f8f9fc;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.analytics-card h3 {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.analytics-card h2 {
+    font-size: 28px;
+    margin: 0;
+    color: #333;
+}
+
+.analytics-progress {
+    margin-top: 25px;
+}
+
+.analytics-progress h3 {
+    margin-bottom: 15px;
+}
+
+.analytics-progress .progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.analytics-progress .progress {
+    height: 100%;
+    background: #4caf50;
+    border-radius: 10px;
+    transition: width 0.5s ease;
+}
+
+.analytics-progress p {
+    margin-top: 12px;
+    color: #666;
+}
+
+@media (max-width: 600px) {
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+}

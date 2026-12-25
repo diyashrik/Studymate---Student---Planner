@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Study Planner - StudyMate</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>StudyMate</h2>
+
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="subjects.html">My Subjects</a>
+                <a href="tasks.html">My Tasks</a>
+                <a href="planner.html" class="active">Study Planner</a>
+                <a href="progress.html">My Progress</a>
+            </nav>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header>
+                <h1>Study Planner</h1>
+                <p>
+                    Organize your topics, manage your schedule,
+                    track exams and recover missed tasks.
+                </p>
+            </header>
+
+            <!-- 1. Knowledge Dependency Mapper -->
+            <section class="tasks">
+
+                <h2>Knowledge Dependency Mapper</h2>
+
+                <p>
+                    Organize topics based on their learning prerequisites.
+                </p>
+
+                <div class="task-input">
+
+                    <select id="topicSubject">
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <input
+                        type="text"
+                        id="topicName"
+                        placeholder="Enter topic name"
+                    >
+
+                    <input
+                        type="text"
+                        id="prerequisite"
+                        placeholder="Prerequisite topic (optional)"
+                    >
+
+                    <button type="button" onclick="addTopic()">
+                        Add Topic
+                    </button>
+
+                </div>
+
+                <div id="topicList"></div>
+
+            </section>
+
+            <!-- 2. Weekly Study Planner -->
+            <section class="tasks">
+
+                <h2>Weekly Study Planner</h2>
+
+                <p>
+                    Create and manage your weekly study timetable.
+                </p>
+
+                <div class="task-input">
+
+                    <select id="studyDay">
+                        <option value="">Select Day</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                        <option>Sunday</option>
+                    </select>
+
+                    <select id="studySubject">
+                        <option value="">Select Subject</option>
+                    </select>
+
+                    <input
+                        type="text"
+                        id="studyTopic"
+                        placeholder="Enter topic"
+                    >
+
+                    <input type="time" id="studyTime">
+
+                    <button type="button" onclick="addStudySchedule()">
+                        Add Schedule
+                    </button>
+
+                </div>
+
+                <div id="weeklySchedule"></div>
+
+            </section>
+
+            <!-- 3. Daily Study Capacity -->
+            <section class="tasks">
+
+                <h2>Daily Study Capacity</h2>
+
+                <p>
+                    Set the number of hours you are available
+                    to study each day.
+                </p>
+
+                <div class="task-input">
+
+                    <select id="capacityDay">
+                        <option value="">Select Day</option>
+                        <option>Monday</option>
+                        <option>Tuesday</option>
+                        <option>Wednesday</option>
+                        <option>Thursday</option>
+                        <option>Friday</option>
+                        <option>Saturday</option>
+                        <option>Sunday</option>
+                    </select>
+
+                    <input
+                        type="number"
+                        id="capacityHours"
+                        placeholder="Available hours"
+                        min="0.5"
+                        max="24"
+                        step="0.5"
+                    >
+
+                    <button type="button" onclick="saveCapacity()">
+                        Save Capacity
+                    </button>
+
+                </div>
+
+                <div id="capacityList"></div>
+
+            </section>
+
+            <!-- 4. Missed Task Recovery -->
+            <section class="tasks">
+
+                <h2>Missed Task Recovery</h2>
+
+                <p>
+                    Review pending tasks whose due dates have passed
+                    and reschedule them.
+                </p>
+
+                <div id="missedTasks">
+                    <p>Checking missed tasks...</p>
+                </div>
+
+            </section>
+
+            <!-- 5. Exam Countdown -->
+            <section class="tasks">
+
+                <h2>Exam Countdown</h2>
+
+<!-- 6. Planned vs Actual Progress Analytics -->
+
+             <section class="tasks">
+
+                <h2>Planned vs Actual Progress</h2>
+
+                <p>
+                    Compare your planned tasks with your completed tasks.
+                </p>
+
+                <div id="analyticsDashboard"></div>
+
+                </section>
+
+
+                <p>
+                    Add your upcoming exams and track the days remaining.
+                </p>
+
+                <div class="task-input">
+
+                    <input
+                        type="text"
+                        id="examName"
+                        placeholder="Enter exam name"
+                    >
+
+                    <input
+                        type="date"
+                        id="examDate"
+                    >
+
+                    <button type="button" onclick="addExam()">
+                        Add Exam
+                    </button>
+
+                </div>
+
+                <div id="examList"></div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="subjects.js"></script>
+    <script src="topics.js"></script>
+    <script src="weekly.js"></script>
+    <script src="capacity.js"></script>
+    <script src="script.js"></script>
+    <script src="recovery.js"></script>
+    <script src="exam.js"></script>
+    <script src="analytics.js"></script>
+
+</body>
+
+</html>
